@@ -1,0 +1,38 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background-image: url("assets/street-view-houses-background-free-vector.jpg");
+    background-size: 200% 100%;   /* IMPORTANT */
+    background-repeat: repeat-x;
+    animation: bak 8s linear infinite;
+}
+
+
+.man {
+    width: 600px;
+    height: 600px;
+    position: absolute;
+    bottom: 0;
+    margin-left: 900px;
+    /* padding-top: 200px; */
+    padding-bottom: 300px;
+}
+
+.man img {
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes bak {
+    0% {
+        background-position: 0% 100%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
